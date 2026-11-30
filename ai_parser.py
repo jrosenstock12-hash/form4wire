@@ -549,20 +549,15 @@ def build_tweet(
     # Market cap
     cap_str = f"{cap_label(stock.get('market_cap', 0))}\n" if stock.get("market_cap") else ""
 
-    # Signal label — more meaningful than a raw number
-    def signal_label(score: int) -> str:
-        if score >= 9: return "Max Conviction"
-        if score >= 8: return "Very High Conviction"
-        if score >= 7: return "High Conviction"
-        if score >= 6: return "Strong Signal"
-        return "Moderate Signal"
+    # Score is still computed for gating and the web feed.
+    # The only score phrase we tweet is "Max Conviction", and only at 9–10.
+    # Lower bands (Strong Signal, High Conviction, etc.) stay off the post
+    # so a normal buy does not read as a weaker call.
+    conviction_line = "\n💡 Max Conviction\n" if signal_score >= 9 else ""
 
     # ── Role header ────────────────────────────────────────────────────────
     remarks = trade.get("insider_remarks", "")
     rh = _role_header(title, remarks)
-
-    # ── Score line ──────────────────────────────────────────────────────────
-    score_line = f"💡 {signal_label(signal_score)}"
 
     # ── Position line ───────────────────────────────────────────────────────
     pos_line = ""
@@ -613,8 +608,7 @@ def build_tweet(
             f"{cluster_line}"
             f"{extra}"
             f"• {date_str}\n"
-            f"\n"
-            f"{score_line}\n"
+            f"{conviction_line}"
             f"\n"
             f"#InsiderTrading #{ticker}"
         )
@@ -630,8 +624,7 @@ def build_tweet(
             f"{cluster_line}"
             f"{extra}"
             f"• {date_str}\n"
-            f"\n"
-            f"{score_line}\n"
+            f"{conviction_line}"
             f"\n"
             f"#InsiderTrading #{ticker}"
         )
@@ -655,8 +648,7 @@ def build_tweet(
             f"{cluster_line}"
             f"{extra}"
             f"• {date_str}\n"
-            f"\n"
-            f"💡 {signal_label(signal_score)}\n"
+            f"{conviction_line}"
             f"\n"
             f"#InsiderTrading #{ticker}"
         )
@@ -689,15 +681,15 @@ Write a concise daily digest tweet using EXACTLY this format:
 • [Insider/$TICKER] — [$value]
 
 🚨 Top Signals:
-• $[TICKER] — [conviction label]
-• $[TICKER] — [conviction label]
+• $[TICKER] — Max Conviction
+• $[TICKER] — Max Conviction
 
 #InsiderTrading #Stocks #Finance
 
 Rules:
 - Top Buys: show up to 3 biggest buys by dollar value, bullet points only
-- Top Signals: show up to 3 trades with score 8 or above only. If none scored 8+, omit this section entirely
-- For conviction labels use: score 9-10="Max Conviction", 8="Very High Conviction", 7="High Conviction", 6="Strong Signal"
+- Top Signals: show up to 3 trades with score 9 or 10 only, each labeled exactly "Max Conviction". If none scored 9+, omit this section entirely
+- Do not use any other conviction phrase. Never write "Very High Conviction", "High Conviction", "Strong Signal", or "Moderate Signal"
 - No other lines, no sell section, no filing counts
 - Keep entire tweet under 280 characters
 - CRITICAL: Your response must start with exactly "📊 INSIDER DAILY DIGEST" — no other text before it
@@ -733,14 +725,15 @@ Write a weekly digest tweet using EXACTLY this format:
 • [Insider/$TICKER] — [$value]
 
 🚨 Top Signals This Week:
-• $[TICKER] — [conviction label]
-• $[TICKER] — [conviction label]
+• $[TICKER] — Max Conviction
+• $[TICKER] — Max Conviction
 
 #InsiderTrading #Stocks #Finance
 
 Rules:
 - Top Buys: show up to 3 biggest buys by dollar value for the week, bullet points only
-- Top Signals: show up to 3 trades with score 8 or above only. If none scored 8+, omit this section entirely
+- Top Signals: show up to 3 trades with score 9 or 10 only, each labeled exactly "Max Conviction". If none scored 9+, omit this section entirely
+- Do not use any other conviction phrase. Never write "Very High Conviction", "High Conviction", "Strong Signal", or "Moderate Signal"
 - No other lines, no sell section, no filing counts, no commentary
 - Keep entire tweet under 280 characters
 - CRITICAL: Your response must start with exactly "📊 INSIDER WEEK IN REVIEW" — no other text before it
