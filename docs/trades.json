@@ -15938,5 +15938,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-11-30T21:20:01.658149+00:00"
+  },
+  {
+    "ticker": "APLD",
+    "company_name": "Applied Digital Corp.",
+    "insider_name": "Zhang Jason Gechen",
+    "insider_title": "President",
+    "role_header": "PRESIDENT",
+    "transaction_date": "2026-11-27",
+    "filed_date": "2026-11-30",
+    "shares_traded": 75000,
+    "price_per_share": 12.91,
+    "total_value": 968250.0,
+    "total_value_fmt": "$968K",
+    "shares_owned_after": 2914227,
+    "position_change_pct": 2.6,
+    "pct_from_52w_high": 75,
+    "signal_score": 6,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-11-30T22:27:28.251722+00:00"
   }
 ]
