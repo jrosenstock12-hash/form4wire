@@ -299,12 +299,26 @@ def process_filing(filing: dict, last_post_time: float = 0, posted_today: set = 
         save_trade(trade)
         log.info(f"  → History saved: {trade.get('insider_name','?')} | ${trade.get('total_value',0):,.0f}")
 
-    # 5b. Size-based dollar threshold
+    # 5b. Size-based dollar threshold.
+    # High-engagement tickers post every real open-market buy.
+    always_post = (
+        code == "P"
+        and ticker.upper() in config.ALWAYS_POST_BUY_TICKERS
+    )
     market_cap = stock.get("market_cap", 0)
-    passes, skip_reason = meets_threshold(trade, tier, market_cap)
-    if not passes:
-        log.info(f"  → SKIP: {skip_reason}")
-        return False
+    if always_post:
+        value = trade.get("total_value", 0) or 0
+        shares = trade.get("shares_traded", 0) or 0
+        price = trade.get("price_per_share", 0) or 0
+        if value <= 0 or shares <= 0 or price <= 0:
+            log.info(f"  → SKIP: ${ticker} always-post ticker but buy has no price or size")
+            return False
+        log.info(f"  → ALWAYS POST: ${ticker} high-engagement ticker — size gate skipped (${value:,.0f})")
+    else:
+        passes, skip_reason = meets_threshold(trade, tier, market_cap)
+        if not passes:
+            log.info(f"  → SKIP: {skip_reason}")
+            return False
 
     # 7. Get insider history
     history     = get_insider_history(ticker, trade.get("insider_name", ""))
@@ -354,12 +368,15 @@ def process_filing(filing: dict, last_post_time: float = 0, posted_today: set = 
 
     # (history already saved before threshold check above)
 
-    # Score gate — different thresholds for buys vs sells
+    # Score gate — different thresholds for buys vs sells.
+    # Always-post tickers skip this gate; the footer label still reflects the real score.
     is_sell = code == "S"
     min_score = config.MIN_SCORE_SELL if is_sell else config.MIN_SCORE_BUY
-    if score < min_score:
+    if score < min_score and not always_post:
         log.info(f"  → SKIP: Score {score}/10 below threshold ({min_score}/10 for {'sells' if is_sell else 'buys'})")
         return False
+    if always_post and score < min_score:
+        log.info(f"  → ALWAYS POST: ${ticker} score {score}/10 below {min_score} — posting anyway")
 
     # 13. Post to X (or save for manual posting in dry run mode)
     if config.DRY_RUN:
@@ -710,6 +727,7 @@ def main():
         log.info("✅ LIVE MODE — posting to X automatically")
     log.info(f"   Poll interval: {config.POLL_INTERVAL_SECONDS}s")
     log.info(f"   Min between posts: {config.MIN_SECONDS_BETWEEN_POSTS//60} min")
+    log.info(f"   Always-post buys: {', '.join(sorted(config.ALWAYS_POST_BUY_TICKERS))}")
 
     # One-time seed: restore trade history from repo if volume is missing or empty
     import shutil as _shutil, json as _json
