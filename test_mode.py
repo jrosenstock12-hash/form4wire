@@ -201,13 +201,29 @@ def run_test(max_filings: int = 10):
         next_earn  = fetch_next_earnings(ticker)
         time.sleep(0.2)
 
-        # 5b. Size-based dollar threshold
+        # 5b. Size-based dollar threshold.
+        # High-engagement tickers post every real open-market buy.
+        always_post = (
+            code == "P"
+            and ticker.upper() in config.ALWAYS_POST_BUY_TICKERS
+        )
         market_cap = stock.get("market_cap", 0)
-        passes, skip_reason = meets_threshold(trade, tier, market_cap)
-        if not passes:
-            skipped.append({"title": filing["title"], "ticker": ticker, "reason": skip_reason})
-            print(f"      → SKIP: {skip_reason}\n")
-            continue
+        if always_post:
+            value = trade.get("total_value", 0) or 0
+            shares = trade.get("shares_traded", 0) or 0
+            price = trade.get("price_per_share", 0) or 0
+            if value <= 0 or shares <= 0 or price <= 0:
+                skip_reason = f"${ticker} always-post ticker but buy has no price or size"
+                skipped.append({"title": filing["title"], "ticker": ticker, "reason": skip_reason})
+                print(f"      → SKIP: {skip_reason}\n")
+                continue
+            print(f"      → ALWAYS POST: ${ticker} high-engagement ticker — size gate skipped\n")
+        else:
+            passes, skip_reason = meets_threshold(trade, tier, market_cap)
+            if not passes:
+                skipped.append({"title": filing["title"], "ticker": ticker, "reason": skip_reason})
+                print(f"      → SKIP: {skip_reason}\n")
+                continue
 
         # 7. Get insider history
         history     = get_insider_history(ticker, trade.get("insider_name", ""))
@@ -243,14 +259,16 @@ def run_test(max_filings: int = 10):
             cluster_flag      = cluster_flag,
         )
 
-        # Score gate
+        # Score gate. Always-post tickers skip it; the footer still uses the real score.
         is_sell = trade.get("transaction_code") == "S"
         min_score = config.MIN_SCORE_SELL if is_sell else config.MIN_SCORE_BUY
-        if score < min_score:
+        if score < min_score and not always_post:
             skip_reason = f"Score {score}/10 below threshold ({min_score}/10 for {'sells' if is_sell else 'buys'})"
             print(f"      → SKIP: {skip_reason}\n")
             skipped.append({"ticker": ticker, "reason": skip_reason})
             continue
+        if always_post and score < min_score:
+            print(f"      → ALWAYS POST: ${ticker} score {score}/10 below {min_score} — posting anyway\n")
 
         posted += 1
         print(f"      → ✅ WOULD POST (Signal: {score}/10)\n")

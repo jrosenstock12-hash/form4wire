@@ -44,6 +44,54 @@ MEGA_LARGE_CAP_MIN  = 250_000    # $250K minimum for mega/large cap companies
 MID_CAP_MIN         = 100_000    # $100K minimum for mid cap companies
 SMALL_CAP_MIN       =  50_000    # $50K minimum for small cap companies
 
+# ── ALWAYS-POST TICKERS ──────────────────────────────────────────────────
+# Retail / meme names that draw views on the ticker alone. Every open-market
+# insider buy (code P) posts, even under the dollar and score gates.
+# Still skipped: sells, awards, gifts, derivatives, indirect-only buys,
+# foreign issuers, non-common securities, SPACs, and stale filings.
+# A buy still needs a real price, share count, and dollar value.
+ALWAYS_POST_BUY_TICKERS = {
+    # Space — same basket as ASTS
+    "ASTS",  # AST SpaceMobile
+    "RKLB",  # Rocket Lab
+    "LUNR",  # Intuitive Machines
+    "JOBY",  # Joby Aviation
+    "ACHR",  # Archer Aviation
+    # Classic meme
+    "GME",   # GameStop
+    "AMC",   # AMC Entertainment
+    # Names that get views on every headline
+    "TSLA",  # Tesla
+    "PLTR",  # Palantir
+    "SMCI",  # Super Micro Computer
+    "RDDT",  # Reddit
+    "DJT",   # Trump Media
+    # Crypto proxies
+    "MSTR",  # Strategy (MicroStrategy)
+    "COIN",  # Coinbase
+    "MARA",  # MARA Holdings
+    "RIOT",  # Riot Platforms
+    # Quantum
+    "IONQ",  # IonQ
+    "RGTI",  # Rigetti
+    "QBTS",  # D-Wave
+    # AI retail
+    "SOUN",  # SoundHound
+    "BBAI",  # BigBear.ai
+    # Nuclear retail
+    "OKLO",  # Oklo
+    "SMR",   # NuScale
+    "NNE",   # Nano Nuclear
+    # Other durable retail favorites
+    "HOOD",  # Robinhood
+    "SOFI",  # SoFi
+    "HIMS",  # Hims & Hers
+    "CVNA",  # Carvana
+    "OPEN",  # Opendoor
+    "RIVN",  # Rivian
+    "UPST",  # Upstart
+}
+
 # ── TRANSACTION TYPE FILTERING ────────────────────────────────────────────
 # Only post intentional trades — not automatic/compensation transactions
 ALLOWED_TRANSACTION_CODES = {
