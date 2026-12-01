@@ -15958,5 +15958,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-11-30T22:27:28.251722+00:00"
+  },
+  {
+    "ticker": "PLUG",
+    "company_name": "PLUG POWER INC",
+    "insider_name": "Crespo Jose Luis",
+    "insider_title": "CEO & President",
+    "role_header": "CEO",
+    "transaction_date": "2026-11-30",
+    "filed_date": "2026-12-01",
+    "shares_traded": 100000,
+    "price_per_share": 1.085,
+    "total_value": 108500.0,
+    "total_value_fmt": "$108K",
+    "shares_owned_after": 407332,
+    "position_change_pct": 32.5,
+    "pct_from_52w_high": 75,
+    "signal_score": 7,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-01T13:37:11.600594+00:00"
   }
 ]
