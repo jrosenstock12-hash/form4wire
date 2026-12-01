@@ -15978,5 +15978,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-01T13:37:11.600594+00:00"
+  },
+  {
+    "ticker": "UMAC",
+    "company_name": "Unusual Machines, Inc.",
+    "insider_name": "Evans Allan Thomas",
+    "insider_title": "Chief Executive Officer",
+    "role_header": "CEO",
+    "transaction_date": "2026-11-30",
+    "filed_date": "2026-12-01",
+    "shares_traded": 100000,
+    "price_per_share": 9.9159,
+    "total_value": 991590.0,
+    "total_value_fmt": "$992K",
+    "shares_owned_after": 265491,
+    "position_change_pct": 60.4,
+    "pct_from_52w_high": 72,
+    "signal_score": 9,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-01T21:12:50.046476+00:00"
   }
 ]
