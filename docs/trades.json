@@ -15998,5 +15998,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-01T21:12:50.046476+00:00"
+  },
+  {
+    "ticker": "UVV",
+    "company_name": "UNIVERSAL CORP /VA/",
+    "insider_name": "Wigner Preston Douglas",
+    "insider_title": "Chairman, President & CEO",
+    "role_header": "CEO",
+    "transaction_date": "2026-11-27",
+    "filed_date": "2026-12-01",
+    "shares_traded": 6114,
+    "price_per_share": 32.8527,
+    "total_value": 200861.41,
+    "total_value_fmt": "$201K",
+    "shares_owned_after": 129204,
+    "position_change_pct": 5.0,
+    "pct_from_52w_high": 45,
+    "signal_score": 5,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-01T21:16:41.230155+00:00"
   }
 ]
