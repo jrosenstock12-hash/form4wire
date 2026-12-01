@@ -16038,5 +16038,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-01T21:48:34.768153+00:00"
+  },
+  {
+    "ticker": "BKD",
+    "company_name": "Brookdale Senior Living Inc.",
+    "insider_name": "FIORAVANTI MARK",
+    "insider_title": "Director",
+    "role_header": "CTO",
+    "transaction_date": "2026-12-01",
+    "filed_date": "2026-12-01",
+    "shares_traded": 50000,
+    "price_per_share": 9.2152,
+    "total_value": 460760.0,
+    "total_value_fmt": "$461K",
+    "shares_owned_after": 73095,
+    "position_change_pct": 216.5,
+    "pct_from_52w_high": 46,
+    "signal_score": 6,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-01T22:04:21.362825+00:00"
   }
 ]
