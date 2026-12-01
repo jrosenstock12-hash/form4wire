@@ -16018,5 +16018,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-01T21:16:41.230155+00:00"
+  },
+  {
+    "ticker": "TMS",
+    "company_name": "Teamshares Inc",
+    "insider_name": "Shiiba Kevin Rikio",
+    "insider_title": "Chief Technology Officer",
+    "role_header": "CTO",
+    "transaction_date": "2026-11-27",
+    "filed_date": "2026-12-01",
+    "shares_traded": 122000,
+    "price_per_share": 4.2384,
+    "total_value": 517085.04,
+    "total_value_fmt": "$517K",
+    "shares_owned_after": 898973,
+    "position_change_pct": 15.7,
+    "pct_from_52w_high": 68,
+    "signal_score": 6,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-01T21:48:34.768153+00:00"
   }
 ]
