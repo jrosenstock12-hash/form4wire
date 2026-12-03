@@ -16138,5 +16138,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-03T20:31:59.113893+00:00"
+  },
+  {
+    "ticker": "BNGO",
+    "company_name": "Bionano Genomics, Inc.",
+    "insider_name": "Luderer Albert",
+    "insider_title": "Interim Chief Executive",
+    "role_header": "CEO",
+    "transaction_date": "2026-12-01",
+    "filed_date": "2026-12-03",
+    "shares_traded": 127439,
+    "price_per_share": 0.871,
+    "total_value": 110999.37,
+    "total_value_fmt": "$111K",
+    "shares_owned_after": 127439,
+    "position_change_pct": null,
+    "pct_from_52w_high": 61,
+    "signal_score": 5,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-03T21:07:22.071211+00:00"
   }
 ]
