@@ -16158,5 +16158,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-03T21:07:22.071211+00:00"
+  },
+  {
+    "ticker": "BNGO",
+    "company_name": "Bionano Genomics, Inc.",
+    "insider_name": "Hastie Alex Reid",
+    "insider_title": "Chief Scientific Officer",
+    "role_header": "C-SUITE",
+    "transaction_date": "2026-12-01",
+    "filed_date": "2026-12-03",
+    "shares_traded": 17221,
+    "price_per_share": 0.871,
+    "total_value": 14999.49,
+    "total_value_fmt": "$15K",
+    "shares_owned_after": 17284,
+    "position_change_pct": null,
+    "pct_from_52w_high": 61,
+    "signal_score": 6,
+    "cluster_count": 3,
+    "unusual_flag": false,
+    "posted_at": "2026-12-03T21:10:27.138978+00:00"
   }
 ]
