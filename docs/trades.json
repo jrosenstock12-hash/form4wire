@@ -16218,5 +16218,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-03T21:45:14.833003+00:00"
+  },
+  {
+    "ticker": "FIVN",
+    "company_name": "Five9, Inc.",
+    "insider_name": "Ramakrishna Sudhakar",
+    "insider_title": "Director",
+    "role_header": "CTO",
+    "transaction_date": "2026-12-02",
+    "filed_date": "2026-12-03",
+    "shares_traded": 11000,
+    "price_per_share": 26.25,
+    "total_value": 288750.0,
+    "total_value_fmt": "$289K",
+    "shares_owned_after": 32336,
+    "position_change_pct": 51.6,
+    "pct_from_52w_high": 34,
+    "signal_score": 5,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-03T22:04:22.930587+00:00"
   }
 ]
