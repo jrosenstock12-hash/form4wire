@@ -16198,5 +16198,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-03T21:11:13.679609+00:00"
+  },
+  {
+    "ticker": "BSTT",
+    "company_name": "Blackstone Real Estate Income Trust, Inc.",
+    "insider_name": "Kolodziej Paul",
+    "insider_title": "CFO and Treasurer",
+    "role_header": "CFO",
+    "transaction_date": "2026-12-01",
+    "filed_date": "2026-12-03",
+    "shares_traded": 1905,
+    "price_per_share": 14.5981,
+    "total_value": 27813.99,
+    "total_value_fmt": "$28K",
+    "shares_owned_after": 4294,
+    "position_change_pct": 79.7,
+    "pct_from_52w_high": null,
+    "signal_score": 5,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-03T21:45:14.833003+00:00"
   }
 ]
