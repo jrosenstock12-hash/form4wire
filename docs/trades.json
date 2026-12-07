@@ -16318,5 +16318,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-07T16:15:12.770593+00:00"
+  },
+  {
+    "ticker": "SPE",
+    "company_name": "SPECIAL OPPORTUNITIES FUND, INC.",
+    "insider_name": "GOLDSTEIN PHILLIP",
+    "insider_title": "Chairman and Secretary",
+    "role_header": "CHAIRMAN",
+    "transaction_date": "2026-12-03",
+    "filed_date": "2026-12-07",
+    "shares_traded": 11570,
+    "price_per_share": 11.7832,
+    "total_value": 136331.75,
+    "total_value_fmt": "$136K",
+    "shares_owned_after": 46392,
+    "position_change_pct": 33.2,
+    "pct_from_52w_high": 24,
+    "signal_score": 6,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-07T21:06:40.343258+00:00"
   }
 ]
