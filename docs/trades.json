@@ -16278,5 +16278,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-04T11:03:46.543841+00:00"
+  },
+  {
+    "ticker": "PMN",
+    "company_name": "ProMIS Neurosciences Inc.",
+    "insider_name": "Max A. Milbury",
+    "insider_title": "Principal Accounting Officer",
+    "role_header": "INSIDER",
+    "transaction_date": "2026-12-03",
+    "filed_date": "2026-12-07",
+    "shares_traded": 4245,
+    "price_per_share": 3.9856,
+    "total_value": 16919.07,
+    "total_value_fmt": "$17K",
+    "shares_owned_after": 10840,
+    "position_change_pct": 64.4,
+    "pct_from_52w_high": 85,
+    "signal_score": 5,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-07T14:40:32.152481+00:00"
   }
 ]
