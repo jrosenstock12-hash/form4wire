@@ -16358,5 +16358,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-07T21:24:01.952533+00:00"
+  },
+  {
+    "ticker": "ABTC",
+    "company_name": "American Bitcoin Corp.",
+    "insider_name": "Mateen Justin",
+    "insider_title": "Director",
+    "role_header": "CTO",
+    "transaction_date": "2026-12-03",
+    "filed_date": "2026-12-07",
+    "shares_traded": 420000,
+    "price_per_share": 5.0453,
+    "total_value": 2119018.5,
+    "total_value_fmt": "$2.1M",
+    "shares_owned_after": 1587297,
+    "position_change_pct": 36.0,
+    "pct_from_52w_high": 85,
+    "signal_score": 8,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-08T02:00:49.614692+00:00"
   }
 ]
