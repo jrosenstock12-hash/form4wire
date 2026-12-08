@@ -16378,5 +16378,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-08T02:00:49.614692+00:00"
+  },
+  {
+    "ticker": "NTHI",
+    "company_name": "NEONC TECHNOLOGIES HOLDINGS, INC.",
+    "insider_name": "Heshmatpour Amir F",
+    "insider_title": "CEO, President",
+    "role_header": "CEO",
+    "transaction_date": "2026-12-07",
+    "filed_date": "2026-12-08",
+    "shares_traded": 34280,
+    "price_per_share": 2.301,
+    "total_value": 78878.28,
+    "total_value_fmt": "$79K",
+    "shares_owned_after": 3462000,
+    "position_change_pct": 1.0,
+    "pct_from_52w_high": 80,
+    "signal_score": 5,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-08T11:04:04.642172+00:00"
   }
 ]
