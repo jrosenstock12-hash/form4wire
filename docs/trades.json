@@ -16398,5 +16398,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-08T11:04:04.642172+00:00"
+  },
+  {
+    "ticker": "LUMN",
+    "company_name": "Lumen Technologies, Inc.",
+    "insider_name": "Johnson Kathleen E",
+    "insider_title": "Chief Executive Officer",
+    "role_header": "CEO",
+    "transaction_date": "2026-12-08",
+    "filed_date": "2026-12-09",
+    "shares_traded": 52800,
+    "price_per_share": 3.8108,
+    "total_value": 201210.24,
+    "total_value_fmt": "$201K",
+    "shares_owned_after": 6299467,
+    "position_change_pct": 0.8,
+    "pct_from_52w_high": 66,
+    "signal_score": 8,
+    "cluster_count": 3,
+    "unusual_flag": false,
+    "posted_at": "2026-12-09T13:05:35.575167+00:00"
   }
 ]
