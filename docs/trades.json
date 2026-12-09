@@ -16498,5 +16498,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-09T21:39:02.198953+00:00"
+  },
+  {
+    "ticker": "ETD",
+    "company_name": "ETHAN ALLEN INTERIORS INC",
+    "insider_name": "Treanor Adam",
+    "insider_title": "Director",
+    "role_header": "CTO",
+    "transaction_date": "2026-12-08",
+    "filed_date": "2026-12-09",
+    "shares_traded": 3500,
+    "price_per_share": 14.3299,
+    "total_value": 50154.82,
+    "total_value_fmt": "$50K",
+    "shares_owned_after": 41065,
+    "position_change_pct": 9.3,
+    "pct_from_52w_high": 43,
+    "signal_score": 5,
+    "cluster_count": 3,
+    "unusual_flag": false,
+    "posted_at": "2026-12-09T21:52:37.866029+00:00"
   }
 ]
