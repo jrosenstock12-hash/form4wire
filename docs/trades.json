@@ -16458,5 +16458,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-09T16:58:34.450219+00:00"
+  },
+  {
+    "ticker": "DEI",
+    "company_name": "Douglas Emmett Inc",
+    "insider_name": "Panzer Kenneth M",
+    "insider_title": "President and COO",
+    "role_header": "PRESIDENT",
+    "transaction_date": "2026-12-08",
+    "filed_date": "2026-12-09",
+    "shares_traded": 109500,
+    "price_per_share": 9.13,
+    "total_value": 999735.0,
+    "total_value_fmt": "$1000K",
+    "shares_owned_after": 983090,
+    "position_change_pct": 12.5,
+    "pct_from_52w_high": 30,
+    "signal_score": 6,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-09T21:13:30.869624+00:00"
   }
 ]
