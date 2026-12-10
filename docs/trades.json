@@ -16678,5 +16678,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-10T23:12:17.973945+00:00"
+  },
+  {
+    "ticker": "MELI",
+    "company_name": "MERCADOLIBRE INC",
+    "insider_name": "Sanders Richard A",
+    "insider_title": "Director",
+    "role_header": "CTO",
+    "transaction_date": "2026-12-08",
+    "filed_date": "2026-12-10",
+    "shares_traded": 3500,
+    "price_per_share": 1436.529,
+    "total_value": 5027851.48,
+    "total_value_fmt": "$5.0M",
+    "shares_owned_after": 4008,
+    "position_change_pct": 689.0,
+    "pct_from_52w_high": 39,
+    "signal_score": 7,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-10T23:31:17.610990+00:00"
   }
 ]
