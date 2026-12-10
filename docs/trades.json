@@ -16598,5 +16598,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-10T01:10:07.157418+00:00"
+  },
+  {
+    "ticker": "CLF",
+    "company_name": "CLEVELAND-CLIFFS INC.",
+    "insider_name": "Goncalves Celso L Jr",
+    "insider_title": "President and CFO",
+    "role_header": "PRESIDENT",
+    "transaction_date": "2026-12-10",
+    "filed_date": "2026-12-10",
+    "shares_traded": 100000,
+    "price_per_share": 11.0404,
+    "total_value": 1104040.0,
+    "total_value_fmt": "$1.1M",
+    "shares_owned_after": 284541,
+    "position_change_pct": 54.2,
+    "pct_from_52w_high": 28,
+    "signal_score": 9,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-10T16:13:55.712213+00:00"
   }
 ]
