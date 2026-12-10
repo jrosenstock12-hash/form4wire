@@ -16618,5 +16618,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-10T16:13:55.712213+00:00"
+  },
+  {
+    "ticker": "SCM",
+    "company_name": "Stellus Capital Investment Corp",
+    "insider_name": "Ladd Robert T.",
+    "insider_title": "President and CEO",
+    "role_header": "CEO",
+    "transaction_date": "2026-12-08",
+    "filed_date": "2026-12-10",
+    "shares_traded": 20000,
+    "price_per_share": 5.795,
+    "total_value": 115900.0,
+    "total_value_fmt": "$116K",
+    "shares_owned_after": 719730,
+    "position_change_pct": 2.9,
+    "pct_from_52w_high": 57,
+    "signal_score": 5,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-10T21:01:21.476301+00:00"
   }
 ]
