@@ -16538,5 +16538,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-09T23:45:50.295663+00:00"
+  },
+  {
+    "ticker": "UWMC",
+    "company_name": "UWM Holdings Corp",
+    "insider_name": "OCO Capital GP LLC",
+    "insider_title": "Managing Member",
+    "role_header": "INSIDER",
+    "transaction_date": "2026-12-08",
+    "filed_date": "2026-12-09",
+    "shares_traded": 5685000,
+    "price_per_share": 1.08,
+    "total_value": 6139800.0,
+    "total_value_fmt": "$6.1M",
+    "shares_owned_after": 45085000,
+    "position_change_pct": 14.4,
+    "pct_from_52w_high": 82,
+    "signal_score": 6,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-10T00:17:06.494890+00:00"
   }
 ]
