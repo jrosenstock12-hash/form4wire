@@ -16658,5 +16658,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-10T21:11:24.527337+00:00"
+  },
+  {
+    "ticker": "CAL",
+    "company_name": "CALERES INC",
+    "insider_name": "Schmidt John W",
+    "insider_title": "President & CEO, Caleres",
+    "role_header": "CEO",
+    "transaction_date": "2026-12-08",
+    "filed_date": "2026-12-10",
+    "shares_traded": 20000,
+    "price_per_share": 8.7882,
+    "total_value": 175763.55,
+    "total_value_fmt": "$176K",
+    "shares_owned_after": 625389,
+    "position_change_pct": 3.3,
+    "pct_from_52w_high": 42,
+    "signal_score": 5,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-10T23:12:17.973945+00:00"
   }
 ]
