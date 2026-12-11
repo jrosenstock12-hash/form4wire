@@ -16818,5 +16818,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-11T17:12:49.490442+00:00"
+  },
+  {
+    "ticker": "UEC",
+    "company_name": "URANIUM ENERGY CORP",
+    "insider_name": "Man Josephine",
+    "insider_title": "Chief Financial Officer",
+    "role_header": "CFO",
+    "transaction_date": "2026-12-11",
+    "filed_date": "2026-12-11",
+    "shares_traded": 10000,
+    "price_per_share": 5.2,
+    "total_value": 52000.0,
+    "total_value_fmt": "$52K",
+    "shares_owned_after": 61304,
+    "position_change_pct": 19.5,
+    "pct_from_52w_high": 74,
+    "signal_score": 7,
+    "cluster_count": 3,
+    "unusual_flag": false,
+    "posted_at": "2026-12-11T18:09:32.642707+00:00"
   }
 ]
