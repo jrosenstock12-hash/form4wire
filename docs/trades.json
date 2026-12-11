@@ -16778,5 +16778,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-11T15:47:01.431053+00:00"
+  },
+  {
+    "ticker": "USCB",
+    "company_name": "USCB FINANCIAL HOLDINGS, INC.",
+    "insider_name": "RODRIGUEZ RAMON A",
+    "insider_title": "Director",
+    "role_header": "CTO",
+    "transaction_date": "2026-12-09",
+    "filed_date": "2026-12-11",
+    "shares_traded": 3000,
+    "price_per_share": 18.19,
+    "total_value": 54570.0,
+    "total_value_fmt": "$55K",
+    "shares_owned_after": 15000,
+    "position_change_pct": 25.0,
+    "pct_from_52w_high": 24,
+    "signal_score": 5,
+    "cluster_count": 3,
+    "unusual_flag": false,
+    "posted_at": "2026-12-11T16:07:52.795103+00:00"
   }
 ]
