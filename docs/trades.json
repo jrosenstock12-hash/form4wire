@@ -16838,5 +16838,25 @@
     "cluster_count": 3,
     "unusual_flag": false,
     "posted_at": "2026-12-11T18:09:32.642707+00:00"
+  },
+  {
+    "ticker": "SF",
+    "company_name": "STIFEL FINANCIAL CORP",
+    "insider_name": "KRUSZEWSKI RONALD J",
+    "insider_title": "Chief Executive Officer",
+    "role_header": "CEO",
+    "transaction_date": "2026-12-11",
+    "filed_date": "2026-12-11",
+    "shares_traded": 16000,
+    "price_per_share": 62.5,
+    "total_value": 1000000.0,
+    "total_value_fmt": "$1.0M",
+    "shares_owned_after": 1899213,
+    "position_change_pct": 0.8,
+    "pct_from_52w_high": 30,
+    "signal_score": 6,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-11T18:46:04.916031+00:00"
   }
 ]
