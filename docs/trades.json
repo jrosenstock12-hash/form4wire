@@ -16918,5 +16918,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-11T21:14:25.955653+00:00"
+  },
+  {
+    "ticker": "ETD",
+    "company_name": "ETHAN ALLEN INTERIORS INC",
+    "insider_name": "Steve Oblak",
+    "insider_title": "Director",
+    "role_header": "CTO",
+    "transaction_date": "2026-12-10",
+    "filed_date": "2026-12-11",
+    "shares_traded": 5000,
+    "price_per_share": 14.1561,
+    "total_value": 70780.5,
+    "total_value_fmt": "$71K",
+    "shares_owned_after": 42565,
+    "position_change_pct": 13.3,
+    "pct_from_52w_high": 44,
+    "signal_score": 6,
+    "cluster_count": 4,
+    "unusual_flag": false,
+    "posted_at": "2026-12-11T22:09:50.937830+00:00"
   }
 ]
