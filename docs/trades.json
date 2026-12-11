@@ -16858,5 +16858,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-11T18:46:04.916031+00:00"
+  },
+  {
+    "ticker": "AVD",
+    "company_name": "AMERICAN VANGUARD CORP",
+    "insider_name": "McDougal Rubin J",
+    "insider_title": "Director",
+    "role_header": "CTO",
+    "transaction_date": "2026-12-11",
+    "filed_date": "2026-12-11",
+    "shares_traded": 72000,
+    "price_per_share": 0.71,
+    "total_value": 51120.0,
+    "total_value_fmt": "$51K",
+    "shares_owned_after": 103872,
+    "position_change_pct": 225.9,
+    "pct_from_52w_high": 87,
+    "signal_score": 5,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-11T20:19:19.516799+00:00"
   }
 ]
