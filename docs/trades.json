@@ -16978,5 +16978,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-14T13:01:10.355926+00:00"
+  },
+  {
+    "ticker": "ONCY",
+    "company_name": "ONCOLYTICS BIOTECH INC",
+    "insider_name": "Kelly Jared",
+    "insider_title": "Chief Executive Officer",
+    "role_header": "CEO",
+    "transaction_date": "2026-12-11",
+    "filed_date": "2026-12-14",
+    "shares_traded": 235000,
+    "price_per_share": 0.22,
+    "total_value": 51700.0,
+    "total_value_fmt": "$52K",
+    "shares_owned_after": 349050,
+    "position_change_pct": 206.0,
+    "pct_from_52w_high": 83,
+    "signal_score": 7,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-14T14:01:13.413305+00:00"
   }
 ]
