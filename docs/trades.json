@@ -17018,5 +17018,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-14T15:10:47.608686+00:00"
+  },
+  {
+    "ticker": "CELC",
+    "company_name": "Celcuity Inc.",
+    "insider_name": "GRYSKA DAVID W",
+    "insider_title": "Director",
+    "role_header": "CTO",
+    "transaction_date": "2026-12-10",
+    "filed_date": "2026-12-14",
+    "shares_traded": 1269,
+    "price_per_share": 66.9302,
+    "total_value": 84999.97,
+    "total_value_fmt": "$85K",
+    "shares_owned_after": 2162,
+    "position_change_pct": 142.1,
+    "pct_from_52w_high": 56,
+    "signal_score": 5,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-14T21:19:35.404229+00:00"
   }
 ]
