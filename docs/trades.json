@@ -17038,5 +17038,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-14T21:19:35.404229+00:00"
+  },
+  {
+    "ticker": "ARAY",
+    "company_name": "ACCURAY INC",
+    "insider_name": "WHITTERS JOSEPH E",
+    "insider_title": "Director",
+    "role_header": "CTO",
+    "transaction_date": "2026-12-10",
+    "filed_date": "2026-12-14",
+    "shares_traded": 25000,
+    "price_per_share": 4.023,
+    "total_value": 100575.0,
+    "total_value_fmt": "$101K",
+    "shares_owned_after": 43106,
+    "position_change_pct": 138.1,
+    "pct_from_52w_high": 91,
+    "signal_score": 6,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-14T21:34:04.257774+00:00"
   }
 ]
