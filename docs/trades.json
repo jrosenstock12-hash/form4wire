@@ -16998,5 +16998,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-14T14:01:13.413305+00:00"
+  },
+  {
+    "ticker": "BBDC",
+    "company_name": "Barings BDC, Inc.",
+    "insider_name": "Mulhern Mark F",
+    "insider_title": "Director",
+    "role_header": "CTO",
+    "transaction_date": "2026-12-11",
+    "filed_date": "2026-12-14",
+    "shares_traded": 31606,
+    "price_per_share": 7.85,
+    "total_value": 248107.1,
+    "total_value_fmt": "$248K",
+    "shares_owned_after": 46461,
+    "position_change_pct": 212.8,
+    "pct_from_52w_high": 18,
+    "signal_score": 5,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-14T15:10:47.608686+00:00"
   }
 ]
