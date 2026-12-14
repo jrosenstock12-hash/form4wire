@@ -17058,5 +17058,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-14T21:34:04.257774+00:00"
+  },
+  {
+    "ticker": "LRN",
+    "company_name": "Stride, Inc.",
+    "insider_name": "Shepherd Brian A.",
+    "insider_title": "Director",
+    "role_header": "CTO",
+    "transaction_date": "2026-12-10",
+    "filed_date": "2026-12-14",
+    "shares_traded": 7500,
+    "price_per_share": 81.94,
+    "total_value": 614550.0,
+    "total_value_fmt": "$615K",
+    "shares_owned_after": 30594,
+    "position_change_pct": 32.5,
+    "pct_from_52w_high": 21,
+    "signal_score": 5,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-14T22:15:04.776649+00:00"
   }
 ]
