@@ -17238,5 +17238,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-15T22:01:40.094112+00:00"
+  },
+  {
+    "ticker": "PROK",
+    "company_name": "PROKIDNEY CORP.",
+    "insider_name": "Control Empresarial de Capitales S.A. de C.V.",
+    "insider_title": "Ten Percent Owner",
+    "role_header": "INSIDER",
+    "transaction_date": "2026-12-11",
+    "filed_date": "2026-12-15",
+    "shares_traded": 8474576,
+    "price_per_share": 1.18,
+    "total_value": 9999999.68,
+    "total_value_fmt": "$10.0M",
+    "shares_owned_after": 82317299,
+    "position_change_pct": 11.5,
+    "pct_from_52w_high": 55,
+    "signal_score": 6,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-15T23:39:51.628396+00:00"
   }
 ]
