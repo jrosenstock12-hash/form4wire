@@ -17098,5 +17098,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-14T22:21:04.250713+00:00"
+  },
+  {
+    "ticker": "MTDR",
+    "company_name": "Matador Resources Co",
+    "insider_name": "Stetson Glenn W",
+    "insider_title": "EVP and COO",
+    "role_header": "COO",
+    "transaction_date": "2026-12-11",
+    "filed_date": "2026-12-15",
+    "shares_traded": 750,
+    "price_per_share": 43.22,
+    "total_value": 32415.0,
+    "total_value_fmt": "$32K",
+    "shares_owned_after": 97519,
+    "position_change_pct": 0.8,
+    "pct_from_52w_high": 35,
+    "signal_score": 5,
+    "cluster_count": 3,
+    "unusual_flag": false,
+    "posted_at": "2026-12-15T12:36:34.939826+00:00"
   }
 ]
