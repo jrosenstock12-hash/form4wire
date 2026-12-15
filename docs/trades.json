@@ -17198,5 +17198,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-15T20:56:26.054658+00:00"
+  },
+  {
+    "ticker": "GEV",
+    "company_name": "GE Vernova Inc.",
+    "insider_name": "ANGEL STEPHEN F",
+    "insider_title": "Director",
+    "role_header": "CTO",
+    "transaction_date": "2026-12-11",
+    "filed_date": "2026-12-15",
+    "shares_traded": 1500,
+    "price_per_share": 695.3972,
+    "total_value": 1043095.8,
+    "total_value_fmt": "$1.0M",
+    "shares_owned_after": 5463,
+    "position_change_pct": 37.9,
+    "pct_from_52w_high": 42,
+    "signal_score": 7,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-15T21:52:16.147902+00:00"
   }
 ]
