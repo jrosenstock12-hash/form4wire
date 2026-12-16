@@ -17398,5 +17398,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-16T22:54:44.691712+00:00"
+  },
+  {
+    "ticker": "INFU",
+    "company_name": "InfuSystem Holdings, Inc",
+    "insider_name": "HUSS BEVERLY A",
+    "insider_title": "Director",
+    "role_header": "CTO",
+    "transaction_date": "2026-12-14",
+    "filed_date": "2026-12-16",
+    "shares_traded": 14700,
+    "price_per_share": 14.3185,
+    "total_value": 210481.95,
+    "total_value_fmt": "$210K",
+    "shares_owned_after": 19000,
+    "position_change_pct": 341.9,
+    "pct_from_52w_high": 7,
+    "signal_score": 5,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-16T23:32:27.328450+00:00"
   }
 ]
