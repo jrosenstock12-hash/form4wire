@@ -17298,5 +17298,25 @@
     "cluster_count": 3,
     "unusual_flag": false,
     "posted_at": "2026-12-16T21:14:31.514943+00:00"
+  },
+  {
+    "ticker": "TFIN",
+    "company_name": "Triumph Financial, Inc.",
+    "insider_name": "Anderson Charles Albert",
+    "insider_title": "Director",
+    "role_header": "CTO",
+    "transaction_date": "2026-12-14",
+    "filed_date": "2026-12-16",
+    "shares_traded": 14400,
+    "price_per_share": 48.77,
+    "total_value": 702288.0,
+    "total_value_fmt": "$702K",
+    "shares_owned_after": 143628,
+    "position_change_pct": 11.1,
+    "pct_from_52w_high": 42,
+    "signal_score": 5,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-16T21:17:15.858203+00:00"
   }
 ]
