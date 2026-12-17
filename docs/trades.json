@@ -17478,5 +17478,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-17T11:08:43.480303+00:00"
+  },
+  {
+    "ticker": "MAIA",
+    "company_name": "MAIA Biotechnology, Inc.",
+    "insider_name": "Guerrero Ramiro",
+    "insider_title": "Director",
+    "role_header": "CTO",
+    "transaction_date": "2026-12-15",
+    "filed_date": "2026-12-17",
+    "shares_traded": 93342,
+    "price_per_share": 1.08,
+    "total_value": 100809.36,
+    "total_value_fmt": "$101K",
+    "shares_owned_after": 859608,
+    "position_change_pct": 12.2,
+    "pct_from_52w_high": 66,
+    "signal_score": 5,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-17T13:32:25.050514+00:00"
   }
 ]
