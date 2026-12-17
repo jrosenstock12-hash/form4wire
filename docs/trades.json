@@ -17538,5 +17538,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-17T21:32:14.202302+00:00"
+  },
+  {
+    "ticker": "CRK",
+    "company_name": "COMSTOCK RESOURCES INC",
+    "insider_name": "JWJ BES, LLC",
+    "insider_title": "",
+    "role_header": "INSIDER",
+    "transaction_date": "2026-12-15",
+    "filed_date": "2026-12-17",
+    "shares_traded": 828993,
+    "price_per_share": 9.9899,
+    "total_value": 8281555.05,
+    "total_value_fmt": "$8.3M",
+    "shares_owned_after": 209129077,
+    "position_change_pct": 0.4,
+    "pct_from_52w_high": 61,
+    "signal_score": 5,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-17T23:52:32.060713+00:00"
   }
 ]
