@@ -17418,5 +17418,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-16T23:32:27.328450+00:00"
+  },
+  {
+    "ticker": "CE",
+    "company_name": "Celanese Corp",
+    "insider_name": "Chuck Kyrish",
+    "insider_title": "SVP & CFO",
+    "role_header": "CFO",
+    "transaction_date": "2026-12-15",
+    "filed_date": "2026-12-16",
+    "shares_traded": 3000,
+    "price_per_share": 41.505,
+    "total_value": 124515.0,
+    "total_value_fmt": "$125K",
+    "shares_owned_after": 32114,
+    "position_change_pct": 10.3,
+    "pct_from_52w_high": 41,
+    "signal_score": 5,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-17T01:32:33.462493+00:00"
   }
 ]
