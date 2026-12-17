@@ -17458,5 +17458,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-17T11:06:21.522228+00:00"
+  },
+  {
+    "ticker": "USAR",
+    "company_name": "USA Rare Earth, Inc.",
+    "insider_name": "BLITZER MICHAEL",
+    "insider_title": "Director",
+    "role_header": "CTO",
+    "transaction_date": "2026-12-16",
+    "filed_date": "2026-12-17",
+    "shares_traded": 600000,
+    "price_per_share": 4.66,
+    "total_value": 2796000.0,
+    "total_value_fmt": "$2.8M",
+    "shares_owned_after": 2455537,
+    "position_change_pct": 32.3,
+    "pct_from_52w_high": 86,
+    "signal_score": 7,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-17T11:08:43.480303+00:00"
   }
 ]
