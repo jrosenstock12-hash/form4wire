@@ -17598,5 +17598,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-18T15:55:07.410051+00:00"
+  },
+  {
+    "ticker": "BORR",
+    "company_name": "Borr Drilling Ltd",
+    "insider_name": "Mawjee Jehan",
+    "insider_title": "Chief Accounting Officer",
+    "role_header": "C-SUITE",
+    "transaction_date": "2026-12-16",
+    "filed_date": "2026-12-18",
+    "shares_traded": 100000,
+    "price_per_share": 1.66,
+    "total_value": 166000.0,
+    "total_value_fmt": "$166K",
+    "shares_owned_after": 157826,
+    "position_change_pct": 172.9,
+    "pct_from_52w_high": 75,
+    "signal_score": 7,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-18T17:03:26.126695+00:00"
   }
 ]
