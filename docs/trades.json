@@ -17578,5 +17578,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-18T00:22:45.097304+00:00"
+  },
+  {
+    "ticker": "CLNE",
+    "company_name": "Clean Energy Fuels Corp.",
+    "insider_name": "Corbus Barclay",
+    "insider_title": "PRESIDENT AND CEO",
+    "role_header": "CEO",
+    "transaction_date": "2026-12-18",
+    "filed_date": "2026-12-18",
+    "shares_traded": 50000,
+    "price_per_share": 1.1395,
+    "total_value": 56977.0,
+    "total_value_fmt": "$57K",
+    "shares_owned_after": 1425021,
+    "position_change_pct": 3.6,
+    "pct_from_52w_high": 60,
+    "signal_score": 5,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-18T15:55:07.410051+00:00"
   }
 ]
