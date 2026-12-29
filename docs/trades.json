@@ -17778,5 +17778,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-28T21:59:20.056359+00:00"
+  },
+  {
+    "ticker": "MITT",
+    "company_name": "TPG Mortgage Investment Trust, Inc.",
+    "insider_name": "Durkin Thomas",
+    "insider_title": "CEO and President",
+    "role_header": "CEO",
+    "transaction_date": "2026-12-29",
+    "filed_date": "2026-12-29",
+    "shares_traded": 100000,
+    "price_per_share": 4.48,
+    "total_value": 448000.0,
+    "total_value_fmt": "$448K",
+    "shares_owned_after": 472832,
+    "position_change_pct": 26.8,
+    "pct_from_52w_high": 52,
+    "signal_score": 7,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-29T21:36:45.730433+00:00"
   }
 ]
