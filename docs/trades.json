@@ -17798,5 +17798,25 @@
     "cluster_count": 0,
     "unusual_flag": false,
     "posted_at": "2026-12-29T21:36:45.730433+00:00"
+  },
+  {
+    "ticker": "VRNO",
+    "company_name": "Verano Holdings Corp.",
+    "insider_name": "Archos George Peter",
+    "insider_title": "CEO, President",
+    "role_header": "CEO",
+    "transaction_date": "2026-12-28",
+    "filed_date": "2026-12-30",
+    "shares_traded": 700000,
+    "price_per_share": 1.8357,
+    "total_value": 1285000.0,
+    "total_value_fmt": "$1.3M",
+    "shares_owned_after": 3977173,
+    "position_change_pct": 21.4,
+    "pct_from_52w_high": 76,
+    "signal_score": 8,
+    "cluster_count": 0,
+    "unusual_flag": false,
+    "posted_at": "2026-12-30T21:07:35.335512+00:00"
   }
 ]
